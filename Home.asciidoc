@@ -1,1 +1,2 @@
 Welcome to the Sangye Modpack wiki, here is some help with the mods functions.
+Descriptions: Sangye Modpack is a mod pack of Minecraft that supports Forge API, all of which are improving the game experience of Minecraft PVP.
